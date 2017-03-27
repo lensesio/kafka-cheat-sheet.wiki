@@ -1,5 +1,3 @@
-# Quick Start 
-
 ## Step 1: Download the code
 
 > wget http://mirror.vorboss.net/apache/kafka/0.10.2.0/kafka_2.11-0.10.2.0.tgz
